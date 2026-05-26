@@ -126,7 +126,7 @@ export default function Navbar() {
               <button className="mt-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-3 rounded-xl font-semibold shadow-lg">
                 Get Started
               </button>
-
+ 
             </div>
 
           </motion.div>
